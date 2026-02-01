@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact<br>Stay Humble. Work Hard. Be Kind. Be Rambo<br>
+🔭 I’m Varun, an MS CS student at Case Western (Summer 2026) who enjoys building reliable software end-to-end. I’ve worked on full-stack products, API integrations, CI/CD workflows, and performance tuning using profiling/debugging tools. Recent work includes networking projects (UDP P2P chat, HTTP proxy, distance vector routing) and GPU performance research (FlashAttention-style CUDA extension). Tech I use: Python, Java, C/C++, Rust, TypeScript, Linux, Docker, Jenkins. <br><br>🤝 I’m looking for Co-op Internships / Full time in Software Engineer and AI/ML Engineer roles<br>🌱 I’m currently learning AI, LLM and RAG AI AGENTS <br>💬 Ask me about<br>⚡ I realized I Performe better in High Pressure Situations <br>Stay Humble. Work Hard. Be Kind.<br>
 
 
 ## 🌐 Socials:
